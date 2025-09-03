@@ -1,0 +1,20 @@
+time {
+    display: block;
+}
+
+.post {
+    margin-bottom: 64px;
+}
+
+.header {
+    padding: 32px;
+}
+
+.form-check {
+    padding-top: 8px;
+    padding-bottom: 32px;
+}
+
+.btn {
+    margin-bottom: 32px;
+}

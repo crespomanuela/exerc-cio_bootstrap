@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="alert alert-success">
+                    Confira as novidades do blog <a href="#">clicando aqui</a> 
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-8 header">
+                <h3>Últimas notícias</h3>
+
+                <div class="container-fluid px-0">
+                    <div class="row g-3">
+                        <div class="col-md-4 post">
+                            <img src="https://placehold.co/180x180" alt="placehold">
+                            <h4 class="h5">Esportes</h4>
+                            <time datetime="30-08-2025">30/08/25</time>
+                            <a href="#" class="btn btn-dark btn-sm">+ info</a>
+                        </div>
+                        <div class="col-md-4 post">
+                            <img src="https://placehold.co/180x180" alt="placehold">
+                            <h4 class="h5">Economia</h4>
+                            <time datetime="30-08-2025">30/08/25</time>
+                            <a href="#" class="btn btn-dark btn-sm">+ info</a>
+                        </div>
+                        <div class="col-md-4 post">
+                            <img src="https://placehold.co/180x180" alt="placehold">
+                            <h4 class="h5">Turismo</h4>
+                            <time datetime="30-08-2025">30/08/25</time>
+                            <a href="#" class="btn btn-dark btn-sm">+ info</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        <div class="row">
+            <div class="col">
+                <h2>Entre em contato</h2>
+                <form>
+                    <label class="form-label" for="nome">Seu nome</label>
+                    <input class="form-control form-control-lg" type="text" id="nome" />
+                    <label for="email" class="form-label">Seu e-mail</label>
+                    <input id="email" type="email" class="form-control">
+                    <label for="mensagem" class="form-label">Sua mensagem</label>
+                    <textarea id="mensagem" class="form-control"></textarea>
+                    <div class="form-check form-switch">
+                    <input 
+                     id="aceito-termos" 
+                     type="checkbox" 
+                     class="form-check-input"
+                     data-bs-toggle="tooltip"
+                     data-bs-placement="right"
+                     title="Acione em azul se deseja receber novidades por e-mail">
+                    <label for="aceito-termos" class="form-check-label">Aceito receber e-mails</label>
+                    </div>
+                    <button class="btn btn-dark">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function (){
+            const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+            [...tooltipTriggerList].forEach(function (tooltipTriggerEl){
+                new bootstrap.Tooltip(tooltipTriggerEl);
+            });
+        });
+    </script>
+</body>
+</html>
